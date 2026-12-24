@@ -1,0 +1,6 @@
+{
+  "name": "VARDORA – Kids Toy Shop",
+  "description": "Premium e-commerce toy store for kids featuring plush toys, building blocks, remote control vehicles, wooden toys, arts & crafts, puzzles, and interactive shopping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
